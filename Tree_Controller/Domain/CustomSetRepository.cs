@@ -262,7 +262,7 @@ namespace Tree_Controller.Domain
         /// <param name="probabilityWeight">New probability weight.</param>
         public void SetProbabilityWeight(string name, int probabilityWeight)
         {
-            for (int i = 0; i <= m_AdvancedForestBrushEntries.Length; i++)
+            for (int i = 0; i < m_AdvancedForestBrushEntries.Length; i++)
             {
                 if (m_AdvancedForestBrushEntries[i].Name == name)
                 {
